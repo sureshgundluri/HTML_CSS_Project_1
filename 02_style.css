@@ -1,0 +1,39 @@
+*{
+            margin: 0;
+            padding: 0;
+        }
+        .section{
+            font-weight:bold;
+            font-size:20px;
+            color:green;
+            border-bottom:3px solid green;
+        }
+        .section-content{
+            margin:10px 0;
+            display: block;
+        }
+        .section-content-links{
+            text-decoration: none;
+        }
+        .language-chip{
+            background-color: green;
+            padding:5px;
+            display: inline-block;
+            margin: 10px 10px 10px 0;
+            border-radius: 10px;
+            color: white;
+
+        }
+        button{
+            background-color: green;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 5px;
+            font-size: medium;
+            cursor: pointer;
+            margin-bottom: 8px;
+        }
+        button:hover{
+            background-color: rgb(61, 199, 61);
+        }
